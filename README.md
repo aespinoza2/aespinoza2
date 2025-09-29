@@ -1,7 +1,6 @@
 # Hi, I'm Agustin 👋
-- Systems engineering student at the University of Arizona
-- Undergraduate research assistant at the UA SpaceTREx Laboratory
-- Currently researching electric/steam propulsion for spacecraft systems 
+- Systems engineer from the University of Arizona.
+- Researching electric/steam propulsion for spacecraft systems .
 
 ### How To Reach Me:
 - 📧 Email: espinozaagustin42@gmail.com 
