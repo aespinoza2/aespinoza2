@@ -1,6 +1,5 @@
 # Hi, I'm Agustin 👋
-- Systems engineer from the University of Arizona.
-- Researching electric/steam propulsion for spacecraft systems .
+Systems Engineer with 2+ years of experience in data analysis, system architecture, and requirements management in aerospace. Experienced in large-scale database management, next-gen engine support, process modeling and automation. Seeking to expand software systems engineering expertise.
 
 ### How To Reach Me:
 - 📧 Email: espinozaagustin42@gmail.com 
